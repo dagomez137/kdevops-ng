@@ -1,6 +1,9 @@
 <!-- SPDX-License-Identifier: copyleft-next-0.3.1 -->
 # kdevops
 
+> [!NOTE]
+> Project has been moved to https://github.com/linux-kdevops/kdevops-ng.
+
 A Linux kernel development and test-automation framework: build kernels and
 QEMU, boot disposable virtual machines, and run kernel test suites against
 them, benchmarks, or any workload, reproducibly, from the browser or the CLI. It
